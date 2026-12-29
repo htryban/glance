@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_horizontal|top" android:paddingHorizontal="8dp" android:clipToPadding="false" android:clipChildren="false">
+    <FrameLayout android:id="@+id/clock_box" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:id="@+id/line" android:layout_width="wrap_content" android:layout_height="49dp"
+        android:background="@drawable/pill" android:paddingHorizontal="5dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+        <TextClock android:id="@+id/date" style="@style/Txt" android:tag="glance:500:20"
+            android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical"
+            android:paddingHorizontal="13dp" android:format12Hour="EEE, MMM d" android:format24Hour="EEE, MMM d"
+            android:textSize="17dp" android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        <ImageView android:id="@+id/rule1" android:layout_width="1.2dp" android:layout_height="18dp"
+            android:src="@color/rule" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        <LinearLayout android:id="@+id/weather" android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="13dp"
+            android:baselineAligned="false">
+            <ImageView android:id="@+id/wx" android:layout_width="24dp" android:layout_height="24dp"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/temp" style="@style/Txt" android:tag="glance:500:20"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.5dp"
+                android:textSize="17dp" android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        </LinearLayout>
+        <ImageView android:id="@+id/rule2" android:layout_width="1.2dp" android:layout_height="18dp"
+            android:src="@color/rule" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        <LinearLayout android:id="@+id/alarm" android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="13dp"
+            android:baselineAligned="false"
+            android:visibility="gone">
+            <ImageView android:id="@+id/slot_icon" android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_alarm"
+                android:tint="@color/ink" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/alarm_time" style="@style/Txt" android:tag="glance:500:20"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.5dp"
+                android:textSize="17dp" android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/cards" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:gravity="center_horizontal" android:orientation="vertical" />
+    <!-- For Panel.java in the launcher, which replaces the bar and what is below it: the contents, and what the taps open. -->
+    <TextView android:id="@+id/data" android:tag="glance:500:20:data" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone">
+        <ImageView android:id="@+id/h0" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h1" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h2" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h3" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h4" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h5" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h6" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h7" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h8" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h9" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h10" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h11" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h12" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h13" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h14" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h15" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h16" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h17" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h18" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h19" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h20" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h21" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h22" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h23" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h24" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h25" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h26" android:layout_width="1dp" android:layout_height="1dp" />
+        <ImageView android:id="@+id/h27" android:layout_width="1dp" android:layout_height="1dp" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+    android:gravity="center_vertical" android:baselineAligned="false" android:paddingTop="3dp">
+    <ImageView android:id="@+id/icon" android:layout_width="23dp" android:layout_height="23dp"
+        android:tint="@color/ink" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:orientation="vertical">
+        <TextView android:id="@+id/title" style="@style/Txt" android:tag="glance:500:19"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end"
+            android:textSize="19sp" android:fontVariationSettings="'wght' 500, 'opsz' 19" />
+        <TextView android:id="@+id/sub" style="@style/Txt" android:tag="glance:500:16"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:ellipsize="end" android:textSize="16sp" android:fontVariationSettings="'wght' 500, 'opsz' 16" />
+    </LinearLayout>
+    <ImageView android:id="@+id/act" android:layout_width="42dp" android:layout_height="42dp" android:padding="9dp"
+        android:tint="@color/ink" android:visibility="gone" />
+</LinearLayout>

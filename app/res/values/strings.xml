@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trydent Glance</string>
+    <string name="description">Pixel-style home screen clock with weather and what is coming up. As an LSPosed module it also gives this widget the Pixel font; nothing else on the phone changes.</string>
+    <string name="widget_name">Clock and what\'s next</string>
+    <string name="widget_description">Time, date, weather, next event and alarm</string>
+    <string name="add_widget">Add to home screen</string>
+    <string name="access">Access</string>
+    <string name="calendar">Calendar</string>
+    <string name="location">Location</string>
+    <string name="location_sum">Approximate, for the forecast. Choose \"Allow all the time\" so it stays right when you travel.</string>
+    <string name="notices">Deliveries and trips</string>
+    <string name="notices_sum">Optional. Reads delivery, ride, boarding and flight notifications on this phone. Nothing is sent anywhere.</string>
+    <string name="on">On</string>
+    <string name="off">Off, tap to turn on</string>
+    <string name="partly">Only while the app is open, tap to change</string>
+    <string name="show">What it shows</string>
+    <string name="calendars">Calendars</string>
+    <string name="calendars_all">All visible calendars</string>
+    <string name="calendars_some">%1$d of %2$d</string>
+    <string name="ahead">How far ahead</string>
+    <string name="alarm">Next alarm</string>
+    <string name="alarm_toggle">Next alarm</string>
+    <string name="rain">Rain or snow on the way</string>
+    <string name="look">Look</string>
+    <string name="size">Text size</string>
+    <string name="clock_font">Clock font</string>
+    <string name="color">Text color</string>
+    <string name="units">Temperature</string>
+    <string name="weather_app">Weather opens</string>
+    <string name="google_weather">Google Weather</string>
+    <string name="credits">Weather by Open-Meteo.com. For the Pixel font, turn this app on in LSPosed (scope: Moto launcher), then restart the launcher.</string>
+    <string name="join">Join call</string>
+    <string name="directions">Directions</string>
+    <string name="dismiss">Dismiss</string>
+</resources>

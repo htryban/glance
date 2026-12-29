@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FFFFFFFF</color>
+    <color name="ink_dark">#FF1F1F1F</color>
+    <color name="rule">#73FFFFFF</color>
+    <color name="rule_dark">#591F1F1F</color>
+    <style name="Settings" parent="@android:style/Theme.DeviceDefault.DayNight" />
+    <style name="Preview" parent="@android:style/Theme.DeviceDefault.NoActionBar" />
+    <!-- Roboto Flex is the built-in stand-in; the LSPosed hook swaps in Google Sans Flex by the views' tags. -->
+    <style name="Txt">
+        <item name="android:fontFamily">roboto-flex</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">5</item>
+    </style>
+    <style name="TxtDark">
+        <item name="android:fontFamily">roboto-flex</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/ink_dark</item>
+    </style>
+</resources>

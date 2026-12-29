@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card"
+    android:layout_width="wrap_content" android:layout_height="42dp" android:orientation="horizontal"
+    android:gravity="center_vertical" android:baselineAligned="false" android:paddingHorizontal="11dp" android:background="@drawable/pill">
+    <ImageView android:id="@+id/icon" android:layout_width="20dp" android:layout_height="20dp"
+        android:tint="@color/ink" android:importantForAccessibility="no" />
+    <TextView android:id="@+id/title" style="@style/Txt" android:tag="glance:500:16" android:maxWidth="190dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+        android:ellipsize="end" android:textSize="16dp" android:fontVariationSettings="'wght' 500, 'opsz' 16" />
+    <TextView android:id="@+id/sub" style="@style/Txt" android:tag="glance:500:16" android:alpha="0.85"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+        android:textSize="16dp" android:fontVariationSettings="'wght' 500, 'opsz' 16" />
+</LinearLayout>

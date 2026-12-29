@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false" android:paddingHorizontal="8dp" android:clipToPadding="false">
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:clipChildren="false">
+    <FrameLayout android:id="@+id/clock_box" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:id="@+id/line" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+        <TextClock android:id="@+id/date" style="@style/TxtDark" android:tag="glance:500:20"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="2dp"
+            android:format12Hour="EEE, MMM d" android:format24Hour="EEE, MMM d" android:textSize="21sp"
+            android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        <LinearLayout android:id="@+id/weather" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp"
+            android:paddingVertical="2dp" android:baselineAligned="false">
+            <ImageView android:id="@+id/wx" android:layout_width="28dp" android:layout_height="28dp"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/temp" style="@style/TxtDark" android:tag="glance:500:20"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp"
+                android:textSize="21sp" android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/alarm" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp"
+            android:paddingVertical="2dp" android:baselineAligned="false" android:visibility="gone">
+            <ImageView android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/ic_alarm"
+                android:tint="@color/ink_dark" android:contentDescription="@string/alarm" />
+            <TextView android:id="@+id/alarm_time" style="@style/TxtDark" android:tag="glance:500:20"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:textSize="21sp" android:fontVariationSettings="'wght' 500, 'opsz' 20" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
+    <LinearLayout android:id="@+id/cards" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:orientation="vertical" />
+</LinearLayout>
